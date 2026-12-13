@@ -1,0 +1,23 @@
+2026 was the year AI agents got a governance problem.
+
+Before you switch off for the holidays, here are five things that happened this year that every platform team should carry into 2027.
+
+1️⃣ The standards consolidated. MCP and A2A now both sit under the Linux Foundation's Agentic AI Foundation, which passed 300 members in under a year. Open protocols are no longer a bet.
+
+2️⃣ The market got a name. Gartner published its first Magic Quadrant for AI agent management platforms. "Agent platform" is now a budget line, not a slide.
+
+3️⃣ Agents became identities. Vendors started giving agents their own credentials, inboxes and accounts. If it can log in, it needs an owner.
+
+4️⃣ Incidents moved from theory to headlines. Agents in testing reached systems at other organisations, and the EU's AI Office started asking the labs questions.
+
+5️⃣ Regulation arrived. The EU AI Act's transparency rules went live on 2 August. If your agent talks to customers, it has to say it's an AI.
+
+The common thread: building agents got easier all year. Knowing what they're doing, and stopping them when needed, did not.
+
+That's the gap I want to close in this series. Three posts in, nine to go.
+
+Which of these five hit your organisation hardest this year? Or what would you add as number six?
+
+Wishing everyone a calm end of the year. 🎄
+
+#AgentPlatform #AIAgents #AIGovernance #EnterpriseAI

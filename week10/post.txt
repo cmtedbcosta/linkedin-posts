@@ -1,0 +1,22 @@
+An agent is only as good as what it remembers, and who else can read it.
+
+Memory is the newest layer vendors are turning into a product.
+
+In December, Salesforce made a governed, shared Agent Memory layer generally available. Attio built its always-on agents on what it calls "Universal Context". The idea is the same: agents that remember customers, decisions and past work across sessions and across agents.
+
+That's what makes agents genuinely useful. It's also a brand-new data store, filled automatically, that most governance programmes haven't heard of yet.
+
+Picture it: an agent helps HR with a sensitive case on Monday. On Thursday, a different agent, serving a different team, draws on the same memory. Who decided that was OK?
+
+Before you switch shared memory on, I'd want answers to four questions:
+
+📝 What may an agent remember? Some things should never be written down, like health data or credentials.
+⏳ For how long? Memory needs retention rules, just like email and documents.
+👀 Who can read it? Other agents, other teams, the vendor? Memory needs access control, not just storage.
+🗑️ How is it deleted? Under GDPR, "the agent remembered it" is not a reason to keep personal data. You need to find and erase it on request.
+
+In Europe, this is where agent governance meets data protection, and your DPO will want a seat at the table.
+
+Does anyone in your organisation own agent memory today? Or is it still "whatever the vendor stores"?
+
+#AgentPlatform #AIAgents #GDPR #AIGovernance

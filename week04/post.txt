@@ -1,0 +1,20 @@
+Here's the agent platform architecture I'd draw on a whiteboard today.
+
+It's the quiet week between the holidays, which is when a lot of us sketch next year's plans. So here's mine, as eight layers. Screenshot it, steal it, argue with it.
+
+🧠 Models: the reasoning engine. Buy, and keep it swappable.
+🔌 Tools and data (MCP): how agents reach your systems. Buy the protocol, build the connectors to what's yours.
+🤝 Agent-to-agent (A2A): how your agents work with agents you didn't build. Early, but adopt the open standard now.
+🗂️ Memory and context: what agents remember and who else can read it. The newest layer, and the least mature.
+🔑 Identity and access: every agent is a user with an owner, scoped rights and a fast off switch. Extend what you already have.
+🛡️ Guardrails and containment: sandboxes, spending limits and human sign-off for anything irreversible. Build the policy, buy the plumbing.
+📈 Evals and observability: is the agent still doing the job well this week? Most teams have evals. Few catch drift in production.
+💶 Cost and governance: the registry, the budgets and cost per completed task. This is where the platform earns its keep.
+
+My rule of thumb for 2027: buy the layers that are standardising, build the ones that encode your own risk appetite, and watch the immature ones closely before you commit.
+
+From next week, I'll take one layer per Monday, starting with protocols.
+
+Which layer is your organisation weakest on going into 2027?
+
+#AgentPlatform #AIAgents #AIGovernance #EnterpriseAI

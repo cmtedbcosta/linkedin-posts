@@ -1,0 +1,21 @@
+Could you revoke a rogue agent's access within an hour? Most companies can't.
+
+RSA's latest report found that 78.6% of organisations need at least an hour to revoke a compromised agent's access, or can't do it at all.
+
+An hour is a long time for software that acts in milliseconds and doesn't take breaks.
+
+The fix starts with a mindset change: every agent is a privileged user. It reads data, sends messages and changes records. It just doesn't have a desk.
+
+Vendors are catching up. Salesforce launched Agent Identity with scoped access in December, and Google gives its Gemini "minis" their own auditable identities inside Workspace.
+
+But a product doesn't answer the questions for you. Before any agent goes live, I'd want three answers on paper:
+
+👤 Who owns this agent? A named person, not a team mailbox. If it misbehaves at 2 a.m., who gets the call?
+🔐 What can it touch? Scoped to the task, not borrowed from the developer's own account. Short-lived credentials, not a key in a config file.
+🛑 How fast can we kill it? One action, from one place, tested before you need it. Measured in minutes.
+
+If you already run joiner, mover and leaver processes for people, you're halfway there. Agents need the same, plus a much faster leaver step.
+
+How long would it take your organisation to cut off one agent today? Honest answers welcome.
+
+#AgentPlatform #AIAgents #IdentitySecurity #AIGovernance

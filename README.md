@@ -11,6 +11,16 @@ Weekly LinkedIn posts on the theme "Agent Platform".
 |------|-------|--------|
 | [01](week01/post.txt) | What an agent platform is | Published 12 Dec 2026 ([LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537541875709440001/)) |
 | [02](week02/post.txt) | Always-on agents | Scheduled Mon 14 Dec 2026, 08:30 CET |
+| [03](week03/post.txt) | 2026 in review | Draft for Mon 21 Dec 2026, awaiting approval |
+| [04](week04/post.txt) | The agent platform stack for 2027 | Draft for Mon 28 Dec 2026, awaiting approval |
+| [05](week05/post.txt) | MCP and A2A | Draft for Mon 4 Jan 2027, awaiting approval |
+| [06](week06/post.txt) | Agent identity | Draft for Mon 11 Jan 2027, awaiting approval |
+| [07](week07/post.txt) | Containment and blast radius | Draft for Mon 18 Jan 2027, awaiting approval |
+| [08](week08/post.txt) | Evals and observability | Draft for Mon 25 Jan 2027, awaiting approval |
+| [09](week09/post.txt) | The EU AI Act for agent builders | Draft for Mon 1 Feb 2027, awaiting approval |
+| [10](week10/post.txt) | Memory and context | Draft for Mon 8 Feb 2027, awaiting approval |
+| [11](week11/post.txt) | Agent economics | Draft for Mon 15 Feb 2027, awaiting approval |
+| [12](week12/post.txt) | Agents as customers | Draft for Mon 22 Feb 2027, awaiting approval |
 
 [schedule.csv](schedule.csv) is the source of truth for what is scheduled and what has gone out.
 

@@ -1,0 +1,28 @@
+Your agents will talk to agents you didn't build. Plan for it.
+
+Two open protocols now do most of the connecting:
+
+🔌 MCP connects an agent to tools and data: your CRM, your tickets, your files.
+🤝 A2A connects an agent to other agents: yours, your vendors', your customers'.
+
+In August, A2A joined MCP under the Linux Foundation's Agentic AI Foundation. Google, Microsoft, Amazon, Anthropic and OpenAI all back it. For once, the big players are pulling in the same direction.
+
+As AAIF's director put it: "Companies don't want just one protocol; they want the whole stack to be open."
+
+Why this matters for leaders, not just engineers:
+
+Most organisations will run agents from several vendors within a year. A CRM agent, a service desk agent, a coding agent, something your own team built. If each one only speaks its vendor's language, you get the integration mess of the 2000s again, with less visibility.
+
+So the choice of protocol is now a procurement question.
+
+My practical ask for this quarter: put three lines in your next AI vendor RFP.
+
+✅ Does it expose and consume tools over MCP?
+✅ Can it delegate to, and accept work from, other agents over A2A?
+✅ Can we see and control those connections from our own platform, not only from your console?
+
+Open protocols don't remove lock-in on their own. But a vendor who says no to all three is telling you something.
+
+Are protocols in your vendor evaluations yet, or still left to the engineering team?
+
+#AgentPlatform #AIAgents #MCP #EnterpriseAI

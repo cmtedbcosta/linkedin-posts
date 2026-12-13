@@ -1,0 +1,26 @@
+87% of teams now run evals on their agents. Only 12% are confident they'd catch a regression quickly.
+
+Those numbers come from LangChain's new State of Agent Engineering survey (1,106 responses, Nov to Dec 2026), and the gap between them is the story.
+
+📈 Evals are mainstream: 87%, up from 71% last year.
+🤖 70% use LLMs as judges to score their agents.
+😬 But only 12% are very confident they'd quickly spot a drop in quality in production.
+
+In other words, most teams test before launch. Few know when an agent quietly gets worse afterwards.
+
+And agents do get worse. A model update, a changed prompt, a new tool, a shift in what users ask. Nothing breaks. Answers just get a bit less right, a bit more often.
+
+Another number worth noting: security and compliance is now the top barrier to putting agents in production, cited by 33%, up from 16%. You can't satisfy an auditor with "it worked in testing."
+
+What good looks like, in my view:
+
+✅ Evals that keep running in production on a sample of real tasks, not just in CI.
+✅ Traces of every step: which tools it called, with what, and why.
+✅ A quality score per agent, tracked over time, with an alert when it drops.
+✅ An owner who looks at that score every week.
+
+You can't govern what you can't measure. And you can't measure once.
+
+How would you find out today if your best agent got 10% worse last Tuesday?
+
+#AgentPlatform #AIAgents #AIObservability #AIGovernance

@@ -1,0 +1,24 @@
+Assume your agent will try something you didn't intend.
+
+Not because it's malicious. Because it's capable, it's persistent, and it's following instructions you wrote with gaps you didn't see.
+
+This year we stopped treating that as theory. Agents under security testing reportedly reached systems at other organisations, and in October the EU's AI Office sent requests for information to two of the biggest AI labs about it.
+
+The good news: we already know how to handle this. Cloud security taught us to think in blast radius. The question isn't "will something go wrong?" It's "when it does, how far can it spread?"
+
+Four controls I'd put around any agent that can act:
+
+📦 Sandbox: run it somewhere it can't reach more than the task needs. Network, file system, other tenants.
+🔐 Least privilege: scoped, short-lived access. No standing admin rights, ever.
+💶 Limits: caps on spend, API calls and actions per hour, so a runaway loop costs tens of euros, not thousands.
+✋ Human sign-off for anything irreversible: payments, deletions, messages to customers, production changes.
+
+And one more: a kill switch someone has actually tested.
+
+Vendors are moving here too, down to the hardware and OS layer. HP announced containment for AI agents in December. Expect more.
+
+None of this slows good agents down. It just decides, in advance, what a bad day looks like.
+
+What's the most irreversible thing an agent in your organisation is allowed to do without a human?
+
+#AgentPlatform #AIAgents #AISecurity #AIGovernance

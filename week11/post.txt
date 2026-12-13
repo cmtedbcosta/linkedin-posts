@@ -1,0 +1,32 @@
+Stop measuring tokens. Start measuring cost per completed task.
+
+Q1 budget reviews are here, and many leaders are asking the same question about last year's agent pilots: what did we actually get for that?
+
+Token counts and seat licences won't answer it. They measure activity, not outcomes.
+
+The real cost of an agent task has five parts:
+
+🧠 Model choice: a frontier model on every step is often overkill.
+🔁 Retries: every failed attempt is paid for.
+📚 Long contexts: stuffing everything into the prompt gets expensive fast.
+🔧 Tool calls: APIs, searches and other systems have their own price.
+👩‍💼 Human review: often the biggest cost, and the one nobody puts in the business case.
+
+So here's a simple formula I use:
+
+(value of a completed task − model and tool cost − human review cost) × volume
+
+If the result is negative, the agent isn't saving money, however impressive the demo was. If you can't fill in the first term, you have an experiment, not a business case.
+
+The good news is that platform teams control the biggest levers:
+
+⚡ Route simple steps to smaller, cheaper models.
+💾 Cache what doesn't change.
+🎯 Cut retries with better evals and clearer tools.
+✋ Spend human review only where risk is high.
+
+Done well, the same task often costs a fraction of what it did in the pilot.
+
+Do you know the cost per completed task for your most-used agent? Or just the monthly bill?
+
+#AgentPlatform #AIAgents #FinOps #EnterpriseAI

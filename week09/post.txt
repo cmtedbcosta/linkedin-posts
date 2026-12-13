@@ -1,0 +1,23 @@
+Article 50 of the EU AI Act is already live. Is your agent telling people it's an AI?
+
+There's been a lot of "the AI Act got delayed" talk this year. Some of it is true. Not all of it.
+
+✅ What's live now: since 2 August 2026, Article 50's transparency duties apply. If people interact with an AI system, they must be told, unless it's obvious. AI-generated content has to be marked as such. These were not delayed.
+
+⏳ What moved: the Digital Omnibus, finalised in July, pushed the high-risk rules back. Stand-alone high-risk systems, such as AI used in hiring or credit decisions, now apply from 2 December 2027. High-risk AI inside regulated products follows on 2 August 2028.
+
+So for most agent teams, transparency is today's job and high-risk is next year's. That's not long, given how fast agents are spreading through HR, finance and customer service.
+
+Three things I'd do this quarter:
+
+1️⃣ Inventory your agents. You can't classify what you can't list. Include the ones inside vendor products.
+2️⃣ Add AI disclosure to every customer-facing agent: chat, email, voice. One clear line is usually enough.
+3️⃣ Map which agents touch high-risk use cases, like recruitment, credit, insurance and access to essential services. Those need a plan for December 2027 now.
+
+Working from Amsterdam, I see many teams treating the AI Act as a legal project. For agents, it's a platform project: the registry, the logs and the disclosures all live there.
+
+Has your organisation started its agent inventory yet?
+
+(Not legal advice. Check the details with your own counsel.)
+
+#AgentPlatform #AIAgents #EUAIAct #AIGovernance

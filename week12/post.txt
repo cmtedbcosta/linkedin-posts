@@ -1,0 +1,23 @@
+Your next customer might be someone's agent.
+
+For eleven weeks, this series has been about managing your own agents. To close, let's flip it around: other people's agents are starting to buy, book and order from you.
+
+🛒 Walmart now lets shoppers authorise agents to buy within spending limits.
+🍕 DoorDash added agent ordering in December.
+📱 Apple is reportedly discussing an app store for agents.
+
+Agentic commerce is moving from demos into live retail. And it changes what your platform has to do, because the agent on the other side isn't yours.
+
+Three things to get ready:
+
+🔌 Agent-readable APIs: if an agent can't understand your catalogue, prices and stock, it will buy somewhere else. A website built for human eyes is not enough.
+🪪 Verify who the agent acts for: a real customer, with real consent? Agent identity isn't only an internal problem.
+💶 Limits and liability: spending caps, returns and disputes when "my agent did it" becomes a sentence your service desk hears every day.
+
+It's the whole stack from Week 4 again, pointed outwards: protocols, identity, containment, evals, the AI Act, memory and economics.
+
+That's the end of Agent Platform series one. Thank you to everyone who read, commented and argued with me over the last twelve weeks. I learned a lot from your replies.
+
+One question to close: which layer would you like a deeper dive on next?
+
+#AgentPlatform #AIAgents #AgenticCommerce #EnterpriseAI

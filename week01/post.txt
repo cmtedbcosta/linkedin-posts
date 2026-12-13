@@ -1,0 +1,25 @@
+By 2028, your company may run more AI agents than it has employees. Who's going to manage them?
+
+Gartner predicts the average Fortune 500 company will run over 150,000 agents by 2028. In 2025 it was fewer than 15.
+
+Only 13% of organisations say they have the right governance in place for agents.
+
+That gap is why a new category just got its own Gartner Magic Quadrant: AI agent management platforms.
+
+So what is an agent platform? It's not a chatbot builder, and it's not just a framework for coding agents.
+
+It's the layer that manages your agents wherever they run, and it answers five questions:
+
+1️⃣ Registry: which agents exist, and who owns each one?
+2️⃣ Identity: what can each agent access, and how fast can you revoke that?
+3️⃣ Policy: what is it allowed to do without a human signing off?
+4️⃣ Observability: is it still doing the job well this week?
+5️⃣ Cost: what does each completed task actually cost?
+
+Building one agent is now easy. Running a few thousand safely, across vendors and teams, is the hard part, and that's where the platform comes in.
+
+Over the next 12 weeks I'll go one layer deeper each Monday, covering protocols, identity, containment, evals, the EU AI Act and the economics.
+
+To start: how many agents do you think your organisation runs today? And does anyone actually know the real number?
+
+#AgentPlatform #AIAgents #AIGovernance #EnterpriseAI

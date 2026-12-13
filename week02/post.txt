@@ -1,0 +1,25 @@
+The most useful agent you deploy next year won't wait for a prompt.
+
+Last week, several vendors shipped "always-on" agents in the same few days.
+
+Attio launched CRM agents that watch emails and calls, update records and draft follow-ups in the background.
+
+Google launched Gemini "minis": sub-agents inside Workspace that can have their own email and Drive accounts.
+
+That's a real shift. A chatbot waits for you, does one thing and stops. An always-on agent watches, decides and acts, often while nobody is looking.
+
+And that changes what your agent platform has to provide:
+
+⏰ Triggers and schedules: what wakes the agent up, and how often?
+💶 Budgets: what stops a background loop from burning money all weekend?
+🧾 Audit trail: what did it do at 3 a.m., and why?
+🔑 Its own identity: if it has an inbox, it's a user. Treat it like one.
+🛑 An off switch: who can pause it, and how fast?
+
+With a chatbot, a bad answer costs you one reply. With a background agent, a bad decision can repeat a thousand times before anyone notices.
+
+The question is no longer "can the agent do the task?" It's "would you know if it stopped doing it well?"
+
+Is anyone in your organisation running agents in the background today? What did you put in place first?
+
+#AgentPlatform #AIAgents #AIGovernance #EnterpriseAI

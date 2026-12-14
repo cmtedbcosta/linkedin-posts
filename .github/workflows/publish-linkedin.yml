@@ -1,12 +1,21 @@
 name: Publish LinkedIn post
 
-# Publishes the next due post from schedule.csv to Daniel's LinkedIn profile.
+# Publishes the next due post from schedule.csv to Daniel's LinkedIn profile
+# and keeps the status table in README.md in sync.
 # publish_at times in schedule.csv are Europe/Amsterdam time.
 on:
   schedule:
-    # Every 15 minutes from 05:00 to 11:45 UTC (06:00-12:45 CET), every day.
-    # GitHub can start scheduled runs a few minutes late.
-    - cron: "*/15 5-11 * * *"
+    # Publishing: every 15 minutes, all day. GitHub's scheduler is best effort
+    # and can skip runs (especially on the hour), so this uses off-peak minutes
+    # and runs all day: if morning runs are skipped, a later run catches up.
+    - cron: "7,22,37,52 * * * *"
+    # Health check: once a day, test the token if a post is due in the next 36 hours,
+    # so an expired token shows up as a failed run (and an email) the day before.
+    - cron: "41 17 * * *"
+  # Editing schedule.csv (e.g. approving a week) refreshes the README table.
+  push:
+    branches: [main]
+    paths: [schedule.csv]
   workflow_dispatch:
     inputs:
       mode:
@@ -18,18 +27,21 @@ on:
 permissions:
   contents: write
 
-# Never run two publishing jobs at the same time.
+# Never run two jobs that write to the repo at the same time.
 concurrency:
   group: linkedin-publish
   cancel-in-progress: false
 
 env:
   SCHEDULE_TZ: Europe/Amsterdam
+  MIN_GAP_HOURS: "20"
   TOKEN_EXPIRES_ON: ${{ vars.LINKEDIN_TOKEN_EXPIRES_ON }}
 
 jobs:
   check:
-    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'check'
+    if: >-
+      (github.event_name == 'workflow_dispatch' && inputs.mode == 'check') ||
+      (github.event_name == 'schedule' && github.event.schedule == '41 17 * * *')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -39,13 +51,40 @@ jobs:
       - name: Check the LinkedIn token
         env:
           LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
-        run: python scripts/publish_due.py check
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python scripts/publish_due.py health
+          else
+            python scripts/publish_due.py check
+          fi
       - name: Show what is due
         run: python scripts/publish_due.py next
 
-  publish:
-    if: github.event_name == 'schedule' || inputs.mode == 'publish'
+  readme:
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update the README status table
+        run: |
+          python scripts/publish_due.py readme
+          if ! git diff --quiet README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update README status table" README.md
+            git pull --rebase
+            git push
+          fi
+
+  publish:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && inputs.mode == 'publish') ||
+      (github.event_name == 'schedule' && github.event.schedule == '7,22,37,52 * * * *')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -59,12 +98,14 @@ jobs:
 
       # Mark the due row "publishing" and push that BEFORE posting, so a
       # crashed or repeated run can never publish the same week twice.
+      # If the push fails, the job stops here and nothing is posted.
       - name: Claim the next due post
         id: claim
         run: |
           python scripts/publish_due.py claim
-          if ! git diff --quiet schedule.csv; then
+          if ! git diff --quiet; then
             git commit -am "Mark next LinkedIn post as publishing"
+            git pull --rebase
             git push
           fi
 
@@ -74,11 +115,15 @@ jobs:
           LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
         run: python scripts/publish_due.py publish "${{ steps.claim.outputs.week }}"
 
+      # Saves "posted" + the URL (or "failed" + the error) and the README table.
       - name: Record the result
         if: always() && steps.claim.outputs.week != ''
         run: |
-          if ! git diff --quiet schedule.csv; then
-            git commit -am "Record LinkedIn result for week ${{ steps.claim.outputs.week }}"
-            git pull --rebase
-            git push
-          fi
+          if git diff --quiet; then exit 0; fi
+          git commit -am "Record LinkedIn result for week ${{ steps.claim.outputs.week }}"
+          for attempt in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep $((attempt * 10))
+          done
+          echo "::error::Could not push the result. Set week ${{ steps.claim.outputs.week }} to 'posted' in schedule.csv by hand."
+          exit 1

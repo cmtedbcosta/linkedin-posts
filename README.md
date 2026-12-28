@@ -13,7 +13,7 @@ Weekly LinkedIn posts on the theme "Agent Platform".
 | [01](week01/post.txt) | What an agent platform is | Published 12 Dec 2026 ([LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537541875709440001/)) |
 | [02](week02/post.txt) | Always-on agents | Published 14 Dec 2026 ([LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538146992657498112/)) |
 | [03](week03/post.txt) | 2026 in review | Published 21 Dec 2026 ([LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540714724846358529/)) |
-| [04](week04/post.txt) | The agent platform stack for 2027 | Scheduled Mon 28 Dec 2026, 08:30 CET |
+| [04](week04/post.txt) | The agent platform stack for 2027 | Publishing now |
 | [05](week05/post.txt) | MCP and A2A | Draft for Mon 4 Jan 2027, awaiting approval |
 | [06](week06/post.txt) | Agent identity | Draft for Mon 11 Jan 2027, awaiting approval |
 | [07](week07/post.txt) | Containment and blast radius | Draft for Mon 18 Jan 2027, awaiting approval |
